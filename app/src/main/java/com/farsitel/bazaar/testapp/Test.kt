@@ -15,3 +15,5 @@ abstract class BaseFragment {
         return emptyArray()
     }
 }
+
+fun publicFunctionTest() {}
